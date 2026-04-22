@@ -1,12 +1,12 @@
 public class Main{
     public static void main(String[] args) {
-        Produk p = new Produk("indomi goreng", "makanan",3500,100);
+        Produk p = new Produk("baju", "pakaian",100000, 5);
 
-        System.out.println(p.stok);
-        // System.out.println(p.harga);
-        // System.out.println(p.kategori);
-        // System.out.println(p.nama);
+        System.out.println(p.getNama());
+        System.out.println(p.getHarga());
 
-        p.tampilInfo();
+        p.setHarga(20000);
+        System.out.println(p.getHarga());
+
     }
 }
