@@ -1,9 +1,9 @@
-package base;
+
 public class Produk {
     private String nama; //hanya bisa diakses dalam class produk
     String kategori; //default - hanya bisa diakses dalam package toko
-    protected double harga; // bisa diakses subclass meskipun beda package
-    public int stok; // bisa diakses dari mana saja 
+    private double harga; // bisa diakses subclass meskipun beda package
+    private int stok; // bisa diakses dari mana saja 
 
     public Produk(String nama, String kategori, double harga, int stok) {
         this.nama = nama;
@@ -11,6 +11,7 @@ public class Produk {
         this.harga = harga;
         this.stok = stok;
     }
+
 
     public void tampilInfo() {
         //semua atribut bisa diakses di sini - kita masih di dalam class produk
