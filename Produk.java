@@ -12,7 +12,16 @@ public class Produk {
         this.stok = stok;
     }
 
-
+    public String getNama(){
+        return nama;
+    }
+    public double getHarga(){
+        return harga;
+    }
+    public int getStok(){
+        return stok;
+    }
+    
     public void tampilInfo() {
         //semua atribut bisa diakses di sini - kita masih di dalam class produk
         System.out.println("produk   :"+nama);
