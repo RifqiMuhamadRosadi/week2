@@ -1,0 +1,6 @@
+public class Makanan extends Produk{
+    public Makanan(String nama, String kategori, double harga, int stok) {
+        super(nama, kategori, harga, stok);
+    }
+
+}
