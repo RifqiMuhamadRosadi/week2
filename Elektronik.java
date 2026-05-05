@@ -11,7 +11,7 @@ public class Elektronik extends Produk{
         }
 
         public void setGaransi(int garansi){
-            if(garansi > 0){
+            if(garansi <= 0){
                 System.out.println("masa expired tidak boleh negatif");
             }else{
                 this.garansi = garansi;
