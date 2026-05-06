@@ -46,13 +46,9 @@ public class Produk {
     }
 
 
-    public void tampilInfo() {
-        //semua atribut bisa diakses di sini - kita masih di dalam class produk
-        System.out.println("produk   :"+nama);
-        System.out.println("harga    : Rp"+harga);
-        System.out.println("stok     :"+stok);
-        System.out.println("---------------");
-    }
+    
+
+
 
 
 
