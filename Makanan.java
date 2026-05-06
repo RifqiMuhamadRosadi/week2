@@ -1,6 +1,6 @@
 
 public class Makanan extends Produk {
-
+    private String kedaluwarsa;
     private int expired;
 
     public Makanan(String nama, String kategori, double harga, int stok) {
