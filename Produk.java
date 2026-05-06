@@ -31,6 +31,20 @@ public class Produk {
         return harga * jumlahBeli;
     }
 
+    public void beli(int jumlahBeli){
+        if(jumlahBeli <= 0){
+            System.out.println("jumlah beli harus lebih dari 0");
+            return;
+        }if (jumlahBeli > stok){
+            System.out.println("stok " + nama + " tidak cukup, sisa stock " + stok);
+            return;
+        
+        }
+        stok -= jumlahBeli;
+        System.out.println("beli " +nama+ " x " +jumlahBeli+ " = Rp" +hitungTotalHarga(jumlahBeli) + " | sisa stok: " + stok)
+        ;
+    }
+
 
     public void tampilInfo() {
         //semua atribut bisa diakses di sini - kita masih di dalam class produk
@@ -39,6 +53,7 @@ public class Produk {
         System.out.println("stok     :"+stok);
         System.out.println("---------------");
     }
+
 
 
 }
