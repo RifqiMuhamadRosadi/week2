@@ -28,5 +28,21 @@ class Elektronik extends Produk {
         System.out.println("--------");
     }
 
+    public double hitungDiskon(int jumlahBeli) {
+        return hitungTotalHarga(jumlahBeli) * PPN;
+    }
+    public double hitungDiskon(int jumlahBeli, double persenPajak) {
+        return hitungTotalHarga(jumlahBeli) * (persenPajak / 100);
+    }
+
+    public double hitungHargaSetelahPajak(int jumlahBeli) {
+        return hitungTotalHarga(jumlahBeli) + hitungPajak(jumlahBeli);
+    }
+
+    @Override
+    public double hitungPajak(double harga) {
+        return harga * 0.20;
+    }
+
     
 }
