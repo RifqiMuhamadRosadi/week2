@@ -45,7 +45,7 @@ abstract class Produk {
         ;
     }
 
-    
+    public abstract void tampilInfo();
 
 
 
