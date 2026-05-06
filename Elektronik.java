@@ -1,5 +1,5 @@
 public class Elektronik extends Produk{
-    private int garansi;
+    private int garansiTahun;
     public Elektronik(String nama, String kategori, double harga, int stok) {
         super(nama, kategori, harga, stok);
         this.garansi = garansi;
