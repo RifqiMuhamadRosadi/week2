@@ -27,6 +27,11 @@ public class Produk {
         this.stok = stok;
     }
 
+    public double hitungTotalHarga(int jumlahBeli){
+        return harga * jumlahBeli;
+    }
+
+
     public void tampilInfo() {
         //semua atribut bisa diakses di sini - kita masih di dalam class produk
         System.out.println("produk   :"+nama);
